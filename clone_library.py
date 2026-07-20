@@ -9,7 +9,7 @@ input_csv = 'final_design_stats.csv'
 output_csv = 'genes.csv'
 
 # Constants
-target_name = 'mMCHR1'
+target_name = 'receptor'
 
 left_PCR_end = 'ctgagctcactcgagaacgtc'
 right_PCR_end = 'caagctggagtacaacctgccg'
